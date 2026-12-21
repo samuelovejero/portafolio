@@ -1,0 +1,37 @@
+﻿id_proveedor;proveedor;rubro;provincia;plazo_pago_dias
+PRV001;Insumos Andina S.A.;Materia prima;Tucumán;30
+PRV002;Soluciones Del Norte S.A.;Servicios;Santiago del Estero;60
+PRV003;Servicios Técnicos Aconquija S.R.L.;Mantenimiento;Santiago del Estero;30
+PRV004;Insumos San Javier S.A.;Materia prima;Buenos Aires;60
+PRV005;Logística Calchaquí S.A.;Transporte;Tucumán;60
+PRV006;Soluciones Lules S.R.L.;Servicios;Tucumán;30
+PRV007;  LOGÍSTICA EL CADILLAL S.A. ;Transporte;Buenos Aires;45
+PRV008;Insumos Tafí S.A.;Materia prima;Salta;30
+PRV009;Envases Famaillá S.R.L.;Embalaje;Tucumán;60
+PRV010;Logística Los Valles S.A.;Transporte;Jujuy;60
+PRV011;Soluciones Río Salí S.A.;Servicios;Jujuy;30
+PRV012;Logística La Cocha S.R.L.;Transporte;Córdoba;30
+PRV013;Servicios Técnicos Simoca S.A.;Mantenimiento;Tucumán;30
+PRV014;Logística Monteros S.A.;Transporte;Catamarca;45
+PRV015;Logística Trancas S.R.L.;Transporte;Buenos Aires;60
+PRV016;Servicios Técnicos Raco S.A.;Mantenimiento;Tucumán;30
+PRV017;Insumos Yerba Buena S.A.;Materia prima;Jujuy;60
+PRV018;Envases El Mollar S.R.L.;Embalaje;Jujuy;60
+PRV019;  SERVICIOS TÉCNICOS AMAICHA S.A. ;Mantenimiento;Tucumán;45
+PRV020;Envases Concepción S.A.;Embalaje;Córdoba;45
+PRV021;Envases Aguilares S.R.L.;Embalaje;Córdoba;60
+PRV022;Soluciones Alderetes S.A.;Servicios;Tucumán;30
+PRV023;Insumos Banda S.A.;Materia prima;Tucumán;30
+PRV024;Insumos Leales S.R.L.;Materia prima;Tucumán;30
+PRV025;Insumos Graneros S.A.;Materia prima;Tucumán;45
+PRV026;Insumos Burruyacú S.A.;Materia prima;Jujuy;30
+PRV027;Logística Chicligasta S.R.L.;Transporte;Santiago del Estero;45
+PRV028;Insumos Cruz Alta S.A.;Materia prima;Santiago del Estero;45
+PRV029;Logística Tapia S.A.;Transporte;Tucumán;60
+PRV030;Insumos Ticucho S.R.L.;Materia prima;Tucumán;45
+PRV031;Logística Medinas S.A.;Transporte;Tucumán;60
+PRV032;Envases Colalao S.A.;Embalaje;Tucumán;60
+PRV033;Soluciones Ampimpa S.R.L.;Servicios;Tucumán;30
+PRV034;Envases Anfama S.A.;Embalaje;Buenos Aires;30
+PRV035;Logística Siambón S.A.;Transporte;Tucumán;30
+PRV036;Logística Choromoro S.R.L.;Transporte;Buenos Aires;30

@@ -46,6 +46,7 @@ Lideré la implementación de un proceso único, digitalizado y centralizado, pa
 ---
 
 ## Power BI, DAX y Power Query
+- **En curso:** [tablero de Compras y Cuentas a Pagar](tablero-compras/) en Power BI, con datos ficticios.
 - **Power Query (M):** lo usé en el trabajo; la primera versión de la conciliación (proyecto 1) la hice con Power Query.
 - **Power BI y DAX:** formación certificada en Data Analytics (UNC / MundoSE, 2026). En el trabajo armé tableros en Excel y Looker Studio. Sigo practicando DAX.
 
